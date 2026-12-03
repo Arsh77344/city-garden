@@ -49,3 +49,18 @@ but small — these are widely-syndicated-looking stock, not obviously agency wo
 - **Photographer:** Camera Treasure
 - **Licence:** Pexels License -- commercial use permitted, no attribution required
 - **Added:** 2026-11-21
+
+### `blog-guests`
+- **Shows:** Guests dancing at an Indian wedding reception, under marigold strings, drapes and chandeliers
+- **Source:** Not established. Supplied by the site owner; the page it came from is unknown.
+- **Platform:** none - not from Pexels, Unsplash or Pixabay
+- **Photographer:** unknown
+- **Licence:** **UNVERIFIED.** No licence is on record for this image and none could be
+  produced at the time it was added. It was added on the owner's instruction, knowingly,
+  after the exposure was set out. It also carries several identifiable faces, which the
+  rules above advise against, and it may be AI-generated - that has not been confirmed
+  either way.
+- **Action:** replace with a licensed stock image or a venue photograph when one exists.
+  `tools/make-card-image.py --slug blog-guests --kicker "Planning" --line "Who actually\ncomes" --theme parch`
+  regenerates the brand card this replaced.
+- **Added:** 2026-12-03
