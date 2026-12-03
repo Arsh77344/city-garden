@@ -71,6 +71,11 @@ description, which have to stay searchable in English. Never a whole paragraph i
 Hindi. If a Hindi word carries the point, give the English in the same sentence the
 first time: *the vidaai, the farewell at the end*.
 
+Where a post's subject is family relations itself — the guest list, the seating, who
+must be invited — five or six touches are fine, a relation chain like *fufa ke taya ki
+chachi* among them, provided each is glossed in its own sentence and none reaches the
+`<h1>`, the `<title>` or the meta description.
+
 **Humour, lightly.** The joke is recognition, not punchlines — the uncle who brings
 eleven uninvited guests, the dupatta that nobody can find, the DJ who starts at full
 volume. One or two moments in a post. Never at the expense of a family, a religion, a
@@ -163,7 +168,7 @@ The draft sent for approval must list every link it used.
 
 ## Calendar
 
-Four posts are live. `todo` rows are the queue, in order. Categories: **W** wedding
+Five posts are live. `todo` rows are the queue, in order. Categories: **W** wedding
 function, **P** planning, **C** other celebration.
 
 | # | Date | Cat | Working title | Target keywords | Status |
@@ -172,7 +177,7 @@ function, **P** planning, **C** other celebration.
 | 2 | 2026-11-06 | P | A wedding timeline that holds up | wedding planner varanasi | done |
 | 3 | 2026-10-30 | P | Questions worth asking before you book | wedding venues in varanasi | done |
 | 4 | 2026-11-21 | P | Indian wedding budget: where the money actually goes | wedding cost in varanasi, indian wedding budget | done |
-| 5 | 2026-12-05 | P | The guest list problem: kitne log aayenge | wedding guest list india | todo |
+| 5 | 2026-12-03 | P | The guest list problem: kitne log aayenge | wedding guest list india | done |
 | 6 | 2026-12-12 | P | Where will everyone stay? Accommodation for outstation guests | wedding accommodation varanasi | todo |
 | 7 | 2026-12-19 | W | Haldi ceremony: planning the yellow morning | haldi ceremony planning, haldi function | todo |
 | 8 | 2026-12-26 | W | Mehendi function: artists, timings, and why it runs late | mehendi function planning | todo |
